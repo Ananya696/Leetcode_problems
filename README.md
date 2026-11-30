@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Ananya696/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Ananya696/Leetcode_problems/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Ananya696/Leetcode_problems/tree/master/0733-flood-fill) |
+| [0766-toeplitz-matrix](https://github.com/Ananya696/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Ananya696/Leetcode_problems/tree/master/0875-koko-eating-bananas) |
 | [0946-validate-stack-sequences](https://github.com/Ananya696/Leetcode_problems/tree/master/0946-validate-stack-sequences) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ananya696/Leetcode_problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/Ananya696/Leetcode_problems/tree/master/0073-set-matrix-zeroes) |
 | [0463-island-perimeter](https://github.com/Ananya696/Leetcode_problems/tree/master/0463-island-perimeter) |
 | [0733-flood-fill](https://github.com/Ananya696/Leetcode_problems/tree/master/0733-flood-fill) |
+| [0766-toeplitz-matrix](https://github.com/Ananya696/Leetcode_problems/tree/master/0766-toeplitz-matrix) |
 | [1260-shift-2d-grid](https://github.com/Ananya696/Leetcode_problems/tree/master/1260-shift-2d-grid) |
 ## Stack
 |  |
